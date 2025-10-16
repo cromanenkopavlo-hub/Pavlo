@@ -1,0 +1,15 @@
+D:\Github\Pavlo\hello world\bin\Debug\net6.0\hello world.exe
+D:\Github\Pavlo\hello world\bin\Debug\net6.0\hello world.deps.json
+D:\Github\Pavlo\hello world\bin\Debug\net6.0\hello world.runtimeconfig.json
+D:\Github\Pavlo\hello world\bin\Debug\net6.0\hello world.dll
+D:\Github\Pavlo\hello world\bin\Debug\net6.0\ref\hello world.dll
+D:\Github\Pavlo\hello world\bin\Debug\net6.0\hello world.pdb
+D:\Github\Pavlo\hello world\obj\Debug\net6.0\hello world.csproj.AssemblyReference.cache
+D:\Github\Pavlo\hello world\obj\Debug\net6.0\hello world.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\Pavlo\hello world\obj\Debug\net6.0\hello world.AssemblyInfoInputs.cache
+D:\Github\Pavlo\hello world\obj\Debug\net6.0\hello world.AssemblyInfo.cs
+D:\Github\Pavlo\hello world\obj\Debug\net6.0\hello world.csproj.CoreCompileInputs.cache
+D:\Github\Pavlo\hello world\obj\Debug\net6.0\hello world.dll
+D:\Github\Pavlo\hello world\obj\Debug\net6.0\ref\hello world.dll
+D:\Github\Pavlo\hello world\obj\Debug\net6.0\hello world.pdb
+D:\Github\Pavlo\hello world\obj\Debug\net6.0\hello world.genruntimeconfig.cache
